@@ -37,11 +37,7 @@ export const Millennialdesigns = () => {
                     ))}
                 </div>
             </CaseStudySection>
-            <CaseStudySection index={'04'} label={'Reflections'} title={'What I learned'}>
-                <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
 
-                </p>
-            </CaseStudySection>
         </div>
     )
 }
