@@ -3,7 +3,7 @@ import {mockData, Tools} from "@/data/mock-data";
 import {products} from '@/data/Products'
 import CurrentProjectsCard from "@/components/CurrentProjectsCard";
 import {ProductsCard} from "@/components/ProductsCard";
-import {GraduationCap, Code, Terminal, Mail, Download, ArrowUpRight, ArrowRight} from "lucide-react";
+import {GraduationCap, Code, Terminal, ArrowRight} from "lucide-react";
 import {ToolsCard} from "@/components/ToolsCard";
 import {JournalEntryCards} from "@/components/JournalEntryCards";
 import {JournalEntries} from "@/data/mock-data";
@@ -32,15 +32,15 @@ export default function Home() {
                       <h2 className={'text-headline-xl-mobile font-headline-xl-mobile md:text-headline-xl md:font-headline-xl'}>
                           I build software, explore ideas, and document what I learn along the way.</h2>
                       <div className={'text-body-lg max-w-2xl space-y-5'}>
-                          <p>I'm <strong className={'font-semibold text-on-surface'}>Kimone Barrett</strong>,
-                          A Computer Science and Business Administration graduate from Saint Mary's University with a
+                          <p>I&#39;m <strong className={'font-semibold text-on-surface'}>Kimone Barrett</strong>,
+                          a Computer Science and Business Administration graduate from Saint Mary&#39;s University with a
                               passion for building technology and exploring new ideas.</p>
 
                           <p>My interests span software development, web and mobile applications, AI/ML, and digital products.
                           I enjoy turning ideas into practical solutions, creating intuitive user experiences, and learning
                               new technologies along the way.<br/></p>
 
-                          <p>I'm always looking for opportunities to collaborate, contribute, solve problems, and
+                          <p>I&#39;m always looking for opportunities to collaborate, contribute, solve problems, and
                               grow as a developer and technology professional.</p>
                       </div>
                   </div>
@@ -108,7 +108,7 @@ export default function Home() {
                       </div>
                   </div>
                   <div className={'mb-[2rem] lg:mb-[4rem] flex flex-col gap-1 md:flex-row justify-between'}>
-                      <p className={'text-body-md font-body-md text-secondary'}>Thoughts, experiments, and things I'm learning and building as a software engineer.</p>
+                      <p className={'text-body-md font-body-md text-secondary'}>Thoughts, experiments, and things I&#39;m learning and building as a software engineer.</p>
                       <a href={`/journal/`} className={'inline-flex items-center whitespace-nowrap gap-1 text-label-md font-label-md text-primary hover:text-on-primary-fixed-variant group'}>
                           View archive & experiments ({JournalEntries.length})
                           <ArrowRight size={16} className={'group-hover:translate-x-0.5 transition-transform'}/>
@@ -136,10 +136,10 @@ export default function Home() {
                   <div className={'grid grid-cols-1 lg:grid-cols-12 gap-4'}>
                       <div className={'md:col-span-5 space-y-[1.5rem]'}>
                           <div className={'bg-background rounded-xl p-[2.5rem] space-y-[2.5rem] shadow-sm'}>
-                              <h3 className={'text-headline-md text-on-surface'}>Hello, I'm Kimone.</h3>
+                              <h3 className={'text-headline-md text-on-surface'}>Hello, I&#39;m Kimone.</h3>
                               <p className={'text-body-md leading-relaxed text-secondary'}>
                                   I am a software developer and recent Computer Science & Business Administration graduate,
-                                  from Saint Mary's University. I focus on bridging complex technical systems with approachable human experience.
+                                  from Saint Mary&#39;s University. I focus on bridging complex technical systems with approachable human experience.
                               </p>
                               <p className={'text-body-md leading-relaxed text-secondary'}>
                                   Whether architecting robust frontend applications for property platforms or experimenting with predictive intelligence,
@@ -198,7 +198,7 @@ export default function Home() {
                                   <div className={'w-16 shrink-0 text-code-sm text-primary font-semibold pt-1'}>2026</div>
                                   <div className={'flex-1'}>
                                       <div className={'flex flex-wrap items-baseline justify-between gap-1'}>
-                                          <div className={'text-label-md text-on-surface font-semibold'}>Saint Mary's University</div>
+                                          <div className={'text-label-md text-on-surface font-semibold'}>Saint Mary&#39;s University</div>
                                           <span className={'text-label-sm text-secondary'}>Graduate</span>
                                       </div>
                                       <p className={'text-body-md text-secondary'}>

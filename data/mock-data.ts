@@ -32,9 +32,9 @@ export const mockData = [
     },
     {
         id: 4,
-        status: 'learning',
-        name: 'AI/ML',
-        slogan: 'Anomaly Detection & Modern LLMs',
+        status: 'in_progress',
+        name: 'Clark & Calm',
+        slogan: 'Booking website for a spa.',
         description: '',
         imageUrl: '',
         techStack: '',
@@ -126,7 +126,7 @@ export const Principles = [
     {
         approach: 'Hands-on',
         description: `A lot of my learning happens through building. Sometimes the easiest way for me to understand a 
-        technology is to create something with it.`,
+        new tool is to create something with it.`,
         icon: Search,
     },{
         approach: 'Collaborative',
@@ -165,7 +165,7 @@ export const resumeContent: ResumeEntry[] = [
         work: [
             {
                 type: 'Client Work',
-                time: 'Contract',
+                time: '2026',
                 company: 'RentalHist',
                 jobTitle: 'Frontend / UX Developer',
                 companyType: 'SaaS Property Management Platform',
@@ -212,7 +212,7 @@ export const resumeContent: ResumeEntry[] = [
         work: [
             {
                 type: 'Co-op',
-                time: '2025',
+                time: '2023',
                 company: 'Lucas Technologies & Analytics',
                 jobTitle: 'Web Developer Intern',
                 companyType: '',

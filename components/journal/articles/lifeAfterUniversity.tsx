@@ -21,7 +21,8 @@ export const LifeAfterUniversity = () => {
                 </p>
                 <p className={'font-body-md text-body-md text-on-surface-variant'}>
                     Post-grad life immediately dismantles that certainty. In software engineering, there is rarely a single solution,
-                    and certainly no TA office hours when you cant figure out the solution to your problem. Learning how to self-diagnose what you don't know, and having the stamina to sit with
+                    and certainly no TA office hours when you cant figure out the solution to your problem. Learning how to self-diagnose
+                    what you don&#39;t know, and having the stamina to sit with
                     open-ended ambiguity is the hidden curriculum of the first year out.
                 </p>
             </section>
@@ -34,13 +35,8 @@ export const LifeAfterUniversity = () => {
                 <p className={'font-body-md text-body-md text-on-surface-variant'}>
                     Entering the job market as an early-career developer in 2026 requires an honest mental posture. We
                     have all seen the LinkedIn highlight reels: peers landing dream roles in various top companies.
-                    What isn't broadcasted is the the automated rejection emails at 5:00 AM, the coffee chat requests on LinkedIn,
+                    What isn&#39;t broadcasted is the the automated rejection emails at 5:00 AM, the coffee chat requests on LinkedIn,
                     and the emotional toll of interviewing for a job position and never hearing back.
-                </p>
-                <p className={'font-body-md text-body-md text-on-surface-variant'}>
-                    Post-grad life immediately dismantles that certainty. In software engineering, there is rarely a single solution,
-                    and certainly no TA office hours when you cant figure out the solution to your problem. Learning how to self-diagnose what you don't know, and having the stamina to sit with
-                    open-ended ambiguity is the hidden curriculum of the first year out.
                 </p>
             </section>
 

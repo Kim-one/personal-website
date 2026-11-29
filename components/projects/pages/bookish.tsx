@@ -73,7 +73,7 @@ export const Bookish = () => {
                         space, and how small UX decisions can affect the overall experience.
                     </p>
                     <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                        It&#39;s also been a reminder that a project doesn&#39;t need to solve a huge problem to be worth building.
+                        It has also been a reminder that a project doesn&#39;t need to solve a huge problem to be worth building.
                     </p>
                     <p className={'text-body-md font-body-md text-primary italic leading-relaxed'}>
                         &#34;Sometimes it&#39;s enough to build something because you personally want it to exist.&#34;
