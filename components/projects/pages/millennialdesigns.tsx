@@ -19,7 +19,7 @@ export const Millennialdesigns = () => {
             </CaseStudySection>
             <CaseStudySection index={'02'} label={'My Role'} title={'Contributions'}>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>I functioned as the sole developer for the website</p>
-                <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>A few of me responsibilities include:</p>
+                <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>A few of my responsibilities include:</p>
                 <ul className={'list-disc pl-12 border-l-4 border-l-amber-300 rounded-l-2xl text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
                     <li>Applied consistent styling, typography, animations, and visual elements to reflect the brand&#39;s identity.</li>
                     <li>Designed and implemented responsive layouts with a focus on usability across desktop and mobile devices.</li>

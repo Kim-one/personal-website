@@ -24,7 +24,7 @@ export const Explore = () => {
                     876Explore started with a simple question:
                 </p>
                 <p className={'pl-4 border-l-4 border-primary rounded-md font-bold italic '}>
-                    What if there were a place to discover local businesses and experiences across Jamaica?
+                    What if there was a place to discover local businesses and experiences across Jamaica?
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
                     There are countless restaurants, shops, services, attractions, and other businesses that people discover
@@ -95,7 +95,7 @@ export const Explore = () => {
                     ))}
                 </div>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
-                    It&#39;s also taught me that building a product is an iterative process.
+                    It has also taught me that building a product is an iterative process.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
                     The original idea doesn&#39;t have to be the final idea. As I build, use, and learn from the project, the

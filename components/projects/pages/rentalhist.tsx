@@ -14,7 +14,7 @@ export const Rentalhist = () => {
                     rental operations and listings.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                    I contributed as a <strong>Frontend Developer</strong>, working on the interface interface and user
+                    I contributed as a <strong>Frontend Developer</strong>, working on the interface and user
                     experience across different areas of the platform.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
@@ -24,10 +24,10 @@ export const Rentalhist = () => {
             </CaseStudySection>
             <CaseStudySection index={'02'} label={'Contributions'} title={'My Role'}>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                    My work on RentalHist his primarily focused on the frontend and user experience.
+                    My work on RentalHist was primarily focused on the frontend and user experience.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                    Some of the areas I've contributed to include:
+                    Some of the areas I&#39;ve contributed to include:
                 </p>
                 <div className={'grid grid-cols-1 lg:grid-cols-3 gap-space-md'}>
                     {Contributions.map(Contribution => (
@@ -53,7 +53,7 @@ export const Rentalhist = () => {
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
                     This required me to think beyond:
                 </p>
-                <p className={'border-l-2 border-secondary pl-4 rounded italic text-label-md'}>"How do I build this?"</p>
+                <p className={'border-l-2 border-secondary pl-4 rounded italic text-label-md'}>&#34;How do I build this?&#34;</p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>and instead ask:</p>
                 <p className={'border-l-2 border-secondary pl-4 rounded italic text-label-md'}>&#34;How does this application already work, and how can I add this
                     feature without disrupting the experience?&#34;</p>
