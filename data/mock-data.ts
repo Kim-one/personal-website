@@ -3,7 +3,7 @@ export const mockData = [
     {
         id: 1,
         status: 'in_progress',
-        name: 'Bookish',
+        name: 'My Next Read',
         slogan: 'Book tracking mobile app',
         description: '',
         imageUrl: '',
@@ -42,10 +42,10 @@ export const mockData = [
     },
 ]
 
-const months = [
-    'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December',
-]
-const date = new Date();
+// const months = [
+//     'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December',
+// ]
+// const date = new Date();
 export const JournalEntries = [
     {
         id: 1,

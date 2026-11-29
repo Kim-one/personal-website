@@ -1,4 +1,4 @@
-import {AreasOfInterest, Principles} from '../../data/mock-data';
+import {AreasOfInterest, Principles} from '@/data/mock-data';
 import {GraduationCap, Wrench, Compass, BrainCircuit} from "lucide-react";
 import {CallBack} from "@/components/CallBack";
 import Image from "next/image";
@@ -238,7 +238,7 @@ export default function AboutPage() {
                                             <p className={'flex flex-wrap items-center gap-space-xs md:gap-space-sm text-body-md font-body-md text-on-surface font-medium'}>
                                                 <span>Personal projects</span>
                                                 {'\u00B7'}
-                                                <span>Bookish</span>
+                                                <span>My Next Read</span>
                                                 {'\u00B7'}
                                                 <span>My portfolio</span>
                                             </p>

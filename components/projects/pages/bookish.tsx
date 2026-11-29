@@ -30,8 +30,8 @@ export const Bookish = () => {
                     to choose from makes it harder to decide what to read.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                    Bookish started as a simple idea, a personal app that could keep track of the books I want to read,
-                    what I'm currently reading, and what I've already finished.
+                    My Next Read started as a simple idea, a personal app that could keep track of the books I want to read,
+                    what I&#39;m currently reading, and what I&#39;ve already finished.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
                     Rather than trying to build another social reading platform, I wanted to keep the experience
@@ -54,7 +54,7 @@ export const Bookish = () => {
                     ))}
                 </div>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                    The app also includes the ability to add books using ISBN or barcode scanning and a random <strong>"Pick Next"</strong>  feature for those moments when choosing what to read becomes the
+                    The app also includes the ability to add books using ISBN or barcode scanning and a random <strong>&#34;Pick Next&#34;</strong>  feature for those moments when choosing what to read becomes the
                     hardest part.
                 </p>
             </CaseStudySection>
@@ -63,20 +63,20 @@ export const Bookish = () => {
             </CaseStudySection>
             <CaseStudySection index={'04'} label={'Reflection'} title={'Reflections'}>
                 <div className={'bg-surface-container-low p-space-lg rounded-xl shadow-sm space-y-space-md'}>
-                    <h1 className={'text-headline-md font-headline-md'}>What I'm Learning</h1>
+                    <h1 className={'text-headline-md font-headline-md'}>What I&#39;m Learning</h1>
                     <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                        Bookish has been less about simply building a mobile application and more about learning how product
+                        My Next Read has been less about simply building a mobile application and more about learning how product
                         decisions change when your building for a different platform.
                     </p>
                     <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                        I've had to think about mobile navigation, local storage, database design, touch interactions, screen
+                        I&#39;ve had to think about mobile navigation, local storage, database design, touch interactions, screen
                         space, and how small UX decisions can affect the overall experience.
                     </p>
                     <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                        It's also been a reminder that a project doesn't need to solve a huge problem to be worth building.
+                        It&#39;s also been a reminder that a project doesn&#39;t need to solve a huge problem to be worth building.
                     </p>
                     <p className={'text-body-md font-body-md text-primary italic leading-relaxed'}>
-                        "Sometimes it's enough to build something because you personally want it to exist."
+                        &#34;Sometimes it&#39;s enough to build something because you personally want it to exist.&#34;
                     </p>
                 </div>
 

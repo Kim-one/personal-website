@@ -25,7 +25,7 @@ export const ProjectsCard = ({project}: {project: ProjectsData}) => (
                         width={1000}
                         height={1000}
                         sizes={'(min-width: 1024px) 58vw, 100vw'}
-                        src={project.image}
+                        src={project.image} loading={'eager'}
                         alt={`${project.name} screenshot`}
                         className={'rounded-lg object-cover w-full aspect-video group-hover:scale-[1.015] ease-out transition-transform duration-500'}
                     />

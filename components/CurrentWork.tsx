@@ -16,7 +16,7 @@ export const CurrentWork = () => {
                         <span className={'font-code-sm text-primary font-semibold'}>01</span>
                         <div className={'space-x-1.5'}>
                             <span className={'font-semibold text-on-surface '}>Building</span>
-                            <span className={'text-on-surface-variant '}>Bookish (Mobile app with offline sync)</span>
+                            <span className={'text-on-surface-variant '}>My Next Read (Mobile app with offline sync)</span>
                         </div>
                     </li>
                     <li className={'flex items-start gap-2'}>
