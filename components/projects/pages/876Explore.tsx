@@ -12,6 +12,10 @@ const Concepts = [
     'Database Structure', 'Product Discovery', 'Future Scalability',
 ]
 
+const stack = [
+    'Next.js', 'PHP', 'Laravel', 'PostgreSQL', 'Railway', 'Vercel'
+]
+
 export const Explore = () => {
     return (
         <div className={'py-space-md space-y-space-xl lg:py-space-2xl lg:space-y-space-2xl'}>
@@ -31,7 +35,7 @@ export const Explore = () => {
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
                     The idea became a platform where users would browse businesses, explore different parishes, find highly
-                    rated places, and discover what's trending.
+                    rated places, and discover what&#39;s trending.
                 </p>
             </CaseStudySection>
 
@@ -40,7 +44,7 @@ export const Explore = () => {
                     The platform is designed around discovery.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
-                    Instead of requiring users to already know what they're looking for, the application can surface businesses
+                    Instead of requiring users to already know what they&#39;re looking for, the application can surface businesses
                     and businesses and places based on categories, location, ratings, and other information.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
@@ -63,13 +67,24 @@ export const Explore = () => {
                     The platform is also designed with room for additional discovery features as the project develops.
                 </p>
             </CaseStudySection>
-            <CaseStudySection index={'04'} label={'Education'} title={'What I Learned'}>
+            <CaseStudySection index={'04'} label={'Stack'} title={'Tech Stack'}>
+                <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
+                    To achieve my goal, I decided to explore a new tech stack that I have never used before:</p>
+                <div className={'grid grid-cols-1 lg:grid-cols-3 gap-space-md'}>
+                    {stack.map(stack => (
+                        <div key={stack} className={'rounded-lg px-space-lg py-space-sm bg-background font-label-sm text-label-sm shadow-sm'}>
+                            {stack}
+                        </div>
+                    ))}
+                </div>
+            </CaseStudySection>
+            <CaseStudySection index={'05'} label={'Education'} title={'What I Learned'}>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
                     876Explore has been an opportunity to experience the process of taking an idea from concept to working
                     full-stack application.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
-                    It has challenged me to think about more than just individual screens and features. I've had to
+                    It has challenged me to think about more than just individual screens and features. I&#39;ve had to
                     consider:
                 </p>
                 <div className={'grid grid-cols-1 lg:grid-cols-3 gap-space-md'}>
@@ -80,10 +95,10 @@ export const Explore = () => {
                     ))}
                 </div>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
-                    It's also taught me that building a product is an iterative process.
+                    It&#39;s also taught me that building a product is an iterative process.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
-                    The original idea doesn't have to be the final idea. As I build, use, and learn from the project, the
+                    The original idea doesn&#39;t have to be the final idea. As I build, use, and learn from the project, the
                     product continues to evolve.
                 </p>
 
