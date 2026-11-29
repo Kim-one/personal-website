@@ -1,7 +1,7 @@
 export const LifeAfterUniversity = () => {
     return (
         <article className="space-y-12 pb-10">
-            <p className={'text-body-lg leading-loose first-letter:float-left first-letter:text-5xl first-letter:pr-3 first-letter:font-headline-xl first-letter:font-bold first-letter:text-primary'}>
+            <p className={'text-body-lg text-on-surface leading-loose first-letter:float-left first-letter:text-5xl first-letter:pr-3 first-letter:font-headline-xl first-letter:font-bold first-letter:text-primary'}>
                 Graduating from university is something I had looked forward to for years. For so long, there was always a
                 clear, predictable next step: finish this semester, pass this course, complete that Software Engineering assignment,
                 make it to the next academic year. December 2025 on a random day of the week I wrote my last exam, and that marked the end of a 4 year journey.
