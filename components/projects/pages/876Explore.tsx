@@ -44,8 +44,8 @@ export const Explore = () => {
                     The platform is designed around discovery.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
-                    Instead of requiring users to already know what they&#39;re looking for, the application can surface businesses
-                    and businesses and places based on categories, location, ratings, and other information.
+                    Instead of requiring users to already know what they&#39;re looking for, the application can allows
+                    user to find places based on categories, location, ratings, and other information.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface leading-relaxed'}>
                     Users can explore different parishes and browse business profiles to learn more about each location.
