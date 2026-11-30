@@ -33,7 +33,7 @@ export const mockData = [
     {
         id: 4,
         status: 'in_progress',
-        name: 'Clark & Calm',
+        name: 'Clarke & Calm',
         slogan: 'Booking website for a spa.',
         description: '',
         imageUrl: '',
