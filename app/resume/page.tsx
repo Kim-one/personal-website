@@ -70,7 +70,7 @@ export default function Resume(){
                                 </div>
                             </div>
                             <div className={'flex flex-col md:items-center gap-space-sm lg:min-w-[240px] shrink-0 pt-space-xs'}>
-                                <a href={'/resume/Kimone_Barrett_Resume_2026 (3).pdf'}  target={'_blank'} rel={'noopener noreferrer'}
+                                <a href={'/resume/Kimone_Barrett_Resume_2026.pdf'}  target={'_blank'} rel={'noopener noreferrer'}
                                    className={'inline-flex items-center gap-space-sm px-space-lg py-space-sm  bg-on-surface text-surface pt-space-xs rounded-lg font-label-md text-label-md hover:bg-primary group'}>
                                     <Download className={'group-hover:translate-y-0.5 transition-transform duration-150'} size={18}/>
                                     <span>
