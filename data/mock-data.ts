@@ -72,7 +72,7 @@ export const Tools = [
     {
         title: 'Backend',
         techStack: [
-            'Laravel', 'PHP', 'MySQL/SQL', 'Node.js', 'Rest APIs', 'Python'
+            'Laravel', 'PHP', 'MySQL/SQL', 'Node.js', 'REST APIs', 'Python'
         ]
     },
     {

@@ -28,7 +28,7 @@ export const CurrentWork = () => {
                     </li>
                     <li className={'p-2 rounded bg-surface-container-low text-on-surface flex items-center gap-1.5'}>
                         <CircleCheck size={14} className={'text-primary'}/>
-                        <span className={'font-medium'}>Open for roles starting in 2026</span>
+                        <span className={'font-medium'}>Open to roles now</span>
                     </li>
                 </ul>
             </div>

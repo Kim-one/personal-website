@@ -40,7 +40,6 @@ export const Bookish = () => {
                 <Callout>
                     No account. No complicated setup. Just open the app, keep track of your books, and figure out
                     what to read next.
-
                 </Callout>
             </CaseStudySection>
             <CaseStudySection index={'02'} label={'Architecture of State'} title={'What I Wanted to Build'}>
