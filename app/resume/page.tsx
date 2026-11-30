@@ -65,7 +65,7 @@ export default function Resume(){
                                 </span>
                                     <span className={'inline-flex items-center gap-x-1.5 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm'}>
                                     <GraduationCap size={15}/>
-                                    <span>BSc 2026</span>
+                                    <span>BSc. 2026</span>
                                 </span>
                                 </div>
                             </div>
@@ -80,7 +80,7 @@ export default function Resume(){
                                 <div className={'grid grid-cols-3 gap-space-xs'}>
                                     <a href={'mailto:kimonebarrett16@gmail.com'} className={'flex flex-col items-center justify-center p-space-sm bg-surface-container hover:bg-surface-container-high rounded-lg text-on-surface transition-colors duration-150'}>
                                         <Mail size={18} />
-                                        <span className={'font-code-sm text-[11px] mt-0.5'}>EMail</span>
+                                        <span className={'font-code-sm text-[11px] mt-0.5'}>Email</span>
                                     </a>
                                     <a href={'https://www.linkedin.com/in/kimone-barrett/'} target={'_blank'} rel={'noopener noreferrer'}
                                        className={'flex flex-col items-center justify-center p-space-sm bg-surface-container hover:bg-surface-container-high rounded-lg text-on-surface transition-colors duration-150'}>
@@ -90,7 +90,7 @@ export default function Resume(){
                                     <a href={'https://github.com/Kim-one'} target={'_blank'} rel={'noopener noreferrer'}
                                        className={'flex flex-col items-center justify-center p-space-sm bg-surface-container hover:bg-surface-container-high rounded-lg text-on-surface transition-colors duration-150'}>
                                         <SquareTerminal size={18}  />
-                                        <span className={'font-code-sm text-[11px] mt-0.5'}>Github</span>
+                                        <span className={'font-code-sm text-[11px] mt-0.5'}>GitHub</span>
                                     </a>
                                 </div>
                             </div>

@@ -1,6 +1,7 @@
 import {ArrowRight} from "lucide-react";
 import Image from "next/image";
 import {JournalEntries} from "@/data/mock-data";
+import {formatReadTime} from "@/app/lib/formatReadTime";
 
 type MonthlyEntryCardProps = {
     entry: typeof JournalEntries[number];
@@ -16,7 +17,7 @@ export const MonthlyEntryCard = ({entry}: MonthlyEntryCardProps) => {
         <div className={'bg-background border border-surface-container-highest p-space-lg rounded-xl shadow-sm group'}>
             <div className={'flex flex-col md:flex-row items-start md:items-center gap-2 mb-space-md'}>
                 <span className={'uppercase bg-[#DDEEDB] text-[#166534] inline-flex flex-nowrap border border-[#166534]/15 rounded-full px-space-sm py-space-xs lg:px-3 lg:py-1 shadow-sm text-code-sm font-code-sm'}>
-                    {entry.type} {'\u00B7'} {entry.totalReadTime} min read
+                    {entry.type} {'\u00B7'} {formatReadTime(entry.totalReadTime)}
                 </span>
                 <span className={'text-secondary text-code-sm font-code-sm uppercase'}>Article of the Month</span>
             </div>

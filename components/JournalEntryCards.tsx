@@ -1,5 +1,6 @@
 import {ArrowRight} from "lucide-react";
 import Link from "next/link";
+import {formatReadTime} from "@/app/lib/formatReadTime";
 
 const Category_Styles: Record<string, string> = {
     'All': 'bg-inverse-surface text-surface',
@@ -14,7 +15,7 @@ export type JournalPageVariant = 'home' | 'journal';
 interface JournalEntryCardProps {
     index: number;
     date: string;
-    time: string;
+    time: number | string;
     type: string;
     title: string;
     description: string;
@@ -46,7 +47,7 @@ export const JournalEntryCards = ({index, date, time, type, title, description, 
                         <div>
                             <span>{dateString}</span>
                             <span className={'mx-1'}>{'\u00B7'}</span>
-                            <span className={`${page === 'home' ? 'text-primary' : ''} `}>{time} mins read</span>
+                            <span className={`${page === 'home' ? 'text-primary' : ''} `}>{formatReadTime(time)}</span>
                         </div>
                         <div className={`${page === 'home' ? 'flex flex-nowrap gap-space-xs my-2 ' : 'hidden'}`}>
                             {techStack.length > 0 && techStack.map(item => (
