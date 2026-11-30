@@ -21,7 +21,7 @@ export const products = [
         type: 'Website Development',
         prodType: 'Client Work',
         category: 'SaaS Frontend UX/UI',
-        description: 'A modern rental management platform where I engineered frontend experiences, tenant occupancy dashboards, real-time analytics graphs, and accessible components UI component systems.',
+        description: 'A modern rental management platform where I engineered frontend experiences, tenant occupancy dashboards, real-time analytics graphs, and accessible UI component systems.',
         technologies: ['React', 'TailwindCSS'],
         image: '/projects/rentalhist.png',
         githublink: '',

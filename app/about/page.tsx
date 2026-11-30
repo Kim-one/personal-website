@@ -66,8 +66,8 @@ export default function AboutPage() {
                                     machine learning, and even game development. I&#39;m interested in continuing to explore,
                                     build, and see where my curiosity takes me.
                                 </p>
-                                <div className={'bg-surface-container p-space-lg space-y-space-sm rounded-xl shadow-sm border-l-4 border-primary'}>
-                                    <p className={'text-primary font-semibold'}>99</p>
+                                <div className={'relative bg-surface-container p-space-lg space-y-space-sm rounded-xl shadow-sm border-l-4 border-primary'}>
+                                    <p className={'absolute -top-2.5 left-1 text-primary/20 font-display-num text-[48px] font-semibold'}>&#34;</p>
                                     <p className={'text-headline-md font-headline-md text-secondary leading-snug'}>
                                         I&#39;m more interested in continuing to explore, build, and see where my curiosity takes me.&#34;</p>
                                     <p className={'text-code-sm font-code-sm text-secondary pt-space-xs'}>- Kimone Barrett</p>
@@ -261,7 +261,7 @@ export default function AboutPage() {
                                     <div className={'flex items-start gap-space-sm pb-space-sm border-b border-surface-container-highest'}>
                                         <BrainCircuit size={18} className={'text-primary shrink-0 mt-0.5'}/>
                                         <div className={'flex flex-col'}>
-                                            <p className={'uppercase text-secondary font-label-sm text-label-sm'}>Think About</p>
+                                            <p className={'uppercase text-secondary font-label-sm text-label-sm'}>Thinking About</p>
                                             <p className={'inline-flex gap-space-sm text-body-md font-body-md text-on-surface font-medium'}>
                                                 What I want the next chapter of my life to look like
                                             </p>
