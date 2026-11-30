@@ -23,7 +23,7 @@ export const CurrentWork = () => {
                         <span className={'font-code-sm text-primary font-semibold'}>02</span>
                         <div className={'space-x-1.5'}>
                             <span className={'font-semibold text-on-surface '}>Exploring</span>
-                            <span className={'text-on-surface-variant '}>Isolation fores models for telemetry</span>
+                            <span className={'text-on-surface-variant '}>Isolation forest models for telemetry</span>
                         </div>
                     </li>
                     <li className={'p-2 rounded bg-surface-container-low text-on-surface flex items-center gap-1.5'}>

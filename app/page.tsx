@@ -226,7 +226,7 @@ export default function Home() {
                   <div className={'mb-space-lg'}>
                       <p className={'text-primary text-code-sm font-code-sm block mb-space-xs font-semibold uppercase tracking-wider'}>Core Stack</p>
                       <p className={'font-headline-md text-headline-md text-on-surface'}>Technologies I work with</p>
-                      <p className={'font-body-md text-body-md text-secondary mt-1'}>Tools and frameworks I leverage daily to produce reliable, reliable high performance software.</p>
+                      <p className={'font-body-md text-body-md text-secondary mt-1'}>Tools and frameworks I leverage daily to produce reliable, high-performance software.</p>
                   </div>
                   <div className={'flex flex-wrap mx-auto items-center gap-4'}>
                       <div className={'grid grid-cols-1 md:grid-cols-3 gap-4'}>

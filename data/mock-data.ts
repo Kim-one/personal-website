@@ -50,10 +50,10 @@ export const JournalEntries = [
     {
         id: 1,
         date: '2026-09-20',
-        totalReadTime: '2',
+        totalReadTime: 1,
         type: 'Thoughts',
         status: '',
-        title: 'My Thoughts about life after university',
+        title: 'My thoughts about life after university',
         slug: 'life_after_university',
         image:'',
         description: 'How my life has been since graduating in 2026.',
@@ -66,13 +66,13 @@ export const Tools = [
     {
         title: 'Frontend',
         techStack: [
-            'React', 'NextJs', 'React Native', 'TailwindCSS', 'TypeScript', 'JavaScript',
+            'React', 'Next.js', 'React Native', 'TailwindCSS', 'TypeScript', 'JavaScript',
         ]
     },
     {
         title: 'Backend',
         techStack: [
-            'Laravel', 'PHP', 'MySQL/SQL', 'NodeJs', 'Rest APIs', 'Python'
+            'Laravel', 'PHP', 'MySQL/SQL', 'Node.js', 'Rest APIs', 'Python'
         ]
     },
     {
@@ -87,7 +87,7 @@ export const AreasOfInterest = [
     {
         type: 'Web',
         title: 'Web Applications',
-        description: `I enjoy creating interfaces that are both function and thoughtfully designed. 
+        description: `I enjoy creating interfaces that are both functional and thoughtfully designed. 
         I'm particularly interested in the space in web development where a technically good application can also feel intuitive 
          and enjoyable to use.`,
         techStack: ['React', 'TailwindCSS', 'TypeScript'],
@@ -96,7 +96,7 @@ export const AreasOfInterest = [
         type: 'Mobile',
         title: 'Mobile',
         description: `I've recently been exploring mobile development through React Native and Expo. Building my own apps
-        has given me a change to think more deeply about user experience, local data, navigation, and what makes an application
+        has given me a chance to think more deeply about user experience, local data, navigation, and what makes an application
         feel natural on a smaller screen.`,
         techStack: ['React Native', 'Expo', 'SQLite'],
     },
@@ -130,7 +130,7 @@ export const Principles = [
         icon: Search,
     },{
         approach: 'Collaborative',
-        description: `I enjoy working with people who bring different perspective to a project. Some of the best ideas
+        description: `I enjoy working with people who bring a different perspective to a project. Some of the best ideas
         come from conversations that change the way you originally thought about a problem.`,
         icon: UserRoundGroup,
     },{
@@ -196,7 +196,7 @@ export const resumeContent: ResumeEntry[] = [
                 type: 'Externship',
                 time: '2025',
                 company: 'Extern',
-                jobTitle: 'Interactive & Spacial Systems',
+                jobTitle: 'Interactive & Spatial Systems',
                 companyType: `Snap AR · BeReal · Unreal Engine (Epic Games)`,
                 jobDescription: `Hands-on project sprint exploring real-time rendering, augmented reality shaders, social
                 UX heuristics, and interactive engine systems.`,
@@ -213,7 +213,7 @@ export const resumeContent: ResumeEntry[] = [
             {
                 type: 'Co-op',
                 time: '2023',
-                company: 'Lucas Technologies & Analytics',
+                company: 'Lucas Technology & Analytics',
                 jobTitle: 'Web Developer Intern',
                 companyType: '',
                 jobDescription: `Upgraded and integrated existing client web products across 26 sites, debugging SQL/MySQL

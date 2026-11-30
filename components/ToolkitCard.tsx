@@ -5,7 +5,7 @@ export const ToolkitCard = () => {
     return (
         <div className={'bg-background p-space-lg rounded-lg flex flex-col justify-center gap-space-sm shadow-sm'}>
             <div className={'flex justify-between'}>
-                <h2 className={'text-primary uppercase tracking-wider text-code-sm font-code-sm font-bold'}>03 / ToolKit</h2>
+                <h2 className={'text-primary uppercase tracking-wider text-code-sm font-code-sm font-bold'}>03 / Toolkit</h2>
                 <Layers2 size={18}/>
             </div>
             {Tools.map((tool, index) => (

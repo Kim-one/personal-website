@@ -63,7 +63,7 @@ export default function AboutPage() {
                                 <p className={'text-on-surface-variant'}>These days, I&#39;m figuring out what comes next.</p>
                                 <p className={'leading-relaxed font-body-md text-body-md text-on-surface-variant'}>
                                     I&#39;m interested in web development, mobile applications, artificial intelligence,
-                                    machine learning, and even game development. I&#39;m more interested in continuing to explore,
+                                    machine learning, and even game development. I&#39;m interested in continuing to explore,
                                     build, and see where my curiosity takes me.
                                 </p>
                                 <div className={'bg-surface-container p-space-lg space-y-space-sm rounded-xl shadow-sm border-l-4 border-primary'}>
@@ -77,9 +77,9 @@ export default function AboutPage() {
                                         <p className={'text-secondary uppercase text-label-sm font-label-sm'}>
                                             Education
                                         </p>
-                                        <p className={'font-body-md text-body-md text-on-surface font-medium mt-0.5'}>BSc CS & Business &#39;26</p>
-                                    </div><
-                                    div className={'bg-background p-space-lg rounded-xl shadow-sm'}>
+                                        <p className={'font-body-md text-body-md text-on-surface font-medium mt-0.5'}>BSc. CS & Business &#39;26</p>
+                                    </div>
+                                    <div className={'bg-background p-space-lg rounded-xl shadow-sm'}>
                                         <p className={'text-secondary uppercase text-label-sm font-label-sm'}>
                                             Focus Area
                                         </p>
@@ -102,7 +102,7 @@ export default function AboutPage() {
                         <div className={'flex flex-col md:flex-row md:justify-between md:items-end'}>
                             <div className={'flex flex-col gap-space-xs'}>
                                 <p className={'text-secondary text-code-sm font-code-sm'}>03.1 / Focus Area</p>
-                                <p className={'text-headline-lg font-headline-lg text-on-surface tracking-tight'}>What I like Building</p>
+                                <p className={'text-headline-lg font-headline-lg text-on-surface tracking-tight'}>What I Like Building</p>
                             </div>
                             <div className={'text-on-surface-variant text-body-md font-body-lg max-w-md'}>
                                 Thoughtful interfaces, tactile mobile products, applied intelligence, and interactive worlds.
@@ -124,7 +124,7 @@ export default function AboutPage() {
                                     </div>
                                     <div className={'flex flex-wrap gap-space-xs pt-space-lg'}>
                                         {interest.techStack.map(tech => (
-                                            <p key={tech} className={'text-label-sm font-body-sm text-secondary bg-surface-container rounded px-3 py.1.5'}>
+                                            <p key={tech} className={'text-label-sm font-body-sm text-secondary bg-surface-container rounded px-3 py-1.5'}>
                                                 {tech}
                                             </p>
                                         ))}
@@ -144,7 +144,7 @@ export default function AboutPage() {
                         <p className={'font-body-md text-body-md text-on-surface-variant leading-relaxed'}>
                             Over the years, I&#39;ve worked on websites, client projects, and personal experiments that have
                             allowed me to explore different sides of development. Each project has taught me something different,
-                            not just about technology, but design, problem solving, collaboration, and what is means to
+                            not just about technology, but design, problem solving, collaboration, and what it means to
                             actually build something for another person.
                         </p>
                         <p className={'font-body-md text-body-md text-on-surface-variant leading-relaxed'}>
@@ -246,7 +246,7 @@ export default function AboutPage() {
                                         </div>
                                     </div>
                                     <div className={'flex items-start gap-space-sm pb-space-sm border-b border-surface-container-highest'}>
-                                        <Compass size={18} className={'text-primary shrink-0 mt-.05'}/>
+                                        <Compass size={18} className={'text-primary shrink-0 mt-1.5'}/>
                                         <div className={'flex flex-col'}>
                                             <p className={'uppercase text-secondary font-label-sm text-label-sm'}>Exploring</p>
                                             <p className={'flex flex-wrap items-center gap-space-xs md:gap-space-sm text-body-md font-body-md text-on-surface font-medium'}>
@@ -261,7 +261,7 @@ export default function AboutPage() {
                                     <div className={'flex items-start gap-space-sm pb-space-sm border-b border-surface-container-highest'}>
                                         <BrainCircuit size={18} className={'text-primary shrink-0 mt-0.5'}/>
                                         <div className={'flex flex-col'}>
-                                            <p className={'uppercase text-secondary font-label-sm text-label-sm'}>Thing About</p>
+                                            <p className={'uppercase text-secondary font-label-sm text-label-sm'}>Think About</p>
                                             <p className={'inline-flex gap-space-sm text-body-md font-body-md text-on-surface font-medium'}>
                                                 What I want the next chapter of my life to look like
                                             </p>

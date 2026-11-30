@@ -30,7 +30,7 @@ export const Bookish = () => {
                     to choose from makes it harder to decide what to read.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
-                    My Next Read started as a simple idea, a personal app that could keep track of the books I want to read,
+                    My Next Read started as a simple idea: a personal app that could keep track of the books I want to read,
                     what I&#39;m currently reading, and what I&#39;ve already finished.
                 </p>
                 <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
@@ -43,9 +43,9 @@ export const Bookish = () => {
 
                 </Callout>
             </CaseStudySection>
-            <CaseStudySection index={'02'} label={'Architecture of State'} title={'What I wanted to Build'}>
+            <CaseStudySection index={'02'} label={'Architecture of State'} title={'What I Wanted to Build'}>
                 <p className={'font-body-lg text-body-lg text-on-surface leading-relaxed'}>
-                    The main idea was to create a simple reading tracker that make managing a physical TBR feel easier. The
+                    The main idea was to create a simple reading tracker that makes managing a physical TBR feel easier. The
                     app is built around three main reading states:
                 </p>
                 <div className={'grid grid-cols-1 lg:grid-cols-3 gap-space-xl'}>
@@ -66,7 +66,7 @@ export const Bookish = () => {
                     <h1 className={'text-headline-md font-headline-md'}>What I&#39;m Learning</h1>
                     <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
                         My Next Read has been less about simply building a mobile application and more about learning how product
-                        decisions change when your building for a different platform.
+                        decisions change when you&#39;re building for a different platform.
                     </p>
                     <p className={'text-body-md font-body-md text-on-surface-variant leading-relaxed'}>
                         I&#39;ve had to think about mobile navigation, local storage, database design, touch interactions, screen
