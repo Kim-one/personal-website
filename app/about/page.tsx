@@ -34,7 +34,8 @@ export default function AboutPage() {
                     <div className={'grid grid-cols-1 gap-space-xl md:grid-cols-12'}>
                         <div className={'md:col-span-5 flex flex-col gap-space-md'}>
                             <div className={'relative aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden shadow-sm'}>
-                                <Image src={'/personalPic.jpg'} alt={'Kimone Barrett'} fill priority sizes={'(max-width: 768px) 100vw, 40vw'}
+                                <Image src={'/gradPic.jpg'} alt={'Kimone Barrett'}
+                                       fill priority sizes={'(max-width: 768px) 100vw, 40vw'}
                                        className={'object-cover object-center'}/>
                                 <div className={'absolute inset-0 bg-gradient-to-t from-on-surface/70 via-on-surface/10 to-transparent opacity-40 pointer-events-none'}></div>
                                 <div className={'absolute bottom-3 left-3 right-3 p-space-sm  bg-surface-container-low/90 backdrop-blur-md rounded-lg'}>
