@@ -15,7 +15,7 @@ export type JournalPageVariant = 'home' | 'journal';
 interface JournalEntryCardProps {
     index: number;
     date: string;
-    time: string;
+    time: number | string;
     type: string;
     title: string;
     description: string;

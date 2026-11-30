@@ -50,7 +50,7 @@ export const JournalEntries = [
     {
         id: 1,
         date: '2026-09-20',
-        totalReadTime: 1,
+        totalReadTime: 2,
         type: 'Thoughts',
         status: '',
         title: 'My thoughts about life after university',
