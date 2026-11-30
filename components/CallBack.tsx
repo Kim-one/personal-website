@@ -12,7 +12,7 @@ export const CallBack = () => {
                         <Mail size={18}/>
                         <span>Send an email</span>
                     </a>
-                    <a href={'/resume/Kimone_Barrett_Resume_112026.pdf'}
+                    <a href={'/resume/Kimone_Barrett_Resume_2026 (3).pdf'}
                        className={'flex items-center bg-surface-container-low hover:bg-surface-container py-2 px-6 rounded-md gap-1 text-label-md'}
                        target={'_blank'} rel={'noopener noreferrer'}
                     >
