@@ -78,7 +78,7 @@ export const Tools = [
     {
         title: 'Tools',
         techStack: [
-            'Git', 'GitHub', 'Intellij', 'Expo', 'Figma',
+            'Git', 'GitHub', 'Intellij', 'Expo', 'Jira', 'Figma',
         ]
     }
 ];
