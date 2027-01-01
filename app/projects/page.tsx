@@ -3,6 +3,7 @@ import {products} from '@/data/Products';
 import {SquareTerminal} from "lucide-react";
 import {useState} from "react";
 import {ProjectsCard} from "@/components/ProjectsCard";
+import {DesignDecks} from "@/components/DesignDecks";
 
 const Sections = [
     'All',
@@ -44,6 +45,7 @@ export default function ProjectsPage() {
                         </p>
                     </div>
                 </section>
+                <DesignDecks/>
                 <section className={'pt-space-xl'}>
                     <div className={'py-6 flex justify-between border-b border-surface-container-highest'}>
                         <div className={'flex flex-nowrap overflow-x-auto items-center gap-space-sm'}>
