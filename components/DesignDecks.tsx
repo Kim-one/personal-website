@@ -101,10 +101,11 @@ export function DesignDecks() {
             </div>
             <div ref={trackRef}
                  onScroll={handleScroll}
-                 className={'flex gap-space-lg overflow-x-auto snap-x snap-mandatory scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'}>
+                 className={'flex gap-space-lg overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'}>
                 {decks.map((deck) => (
-                    <article key={deck.id} className={'rounded-xl border border-surface-container-highest bg-surface-container/40 shadow-sm snap-start shrink-0 w-full md:w-[78%] lg:w-[68%]'}>
-                        <div className={'w-full overflow-hidden  bg-surface-container'}>
+                    <article key={deck.id}
+                             className={'snap-start shrink-0 w-full md:w-[78%] lg:w-[68%] rounded-xl border border-surface-container-highest bg-surface-container/40 overflow-hidden shadow-sm'}>
+                        <div className={'w-full overflow-hidden bg-surface-container'}>
                             <iframe src={deck.embedUrl}
                                     title={deck.title}
                                     className={'aspect-video border-0'}
@@ -113,7 +114,7 @@ export function DesignDecks() {
                                     allow={'fullscreen'}
                             />
                         </div>
-                        <div className={'p-4 flex justify-between'}>
+                        <div className={'p-4 flex flex-col gap-2 sm:flex-row sm:justify-between'}>
                             <div className={'space-y-0.5 min-w-0'}>
                                 <div className={'flex items-center gap-2 text-code-sm font-code-sm text-secondary'}>
                                     <span className={'text-primary font-bold'}>{deck.number}</span>
